@@ -1,0 +1,1 @@
+- [기술 정리](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%EA%B8%B0%EC%88%A0-%EC%A0%95%EB%A6%AC)
