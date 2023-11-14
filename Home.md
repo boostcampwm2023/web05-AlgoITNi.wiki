@@ -1,9 +1,10 @@
 <!-- 로고 -->
 
+
 **너 알고리즘 얼마나 알고있니?**
 # ✨ AlgoITNi
 #### 동료들과 함께 소통하며(화상, 음성, 채팅) 알고리즘 학습을 할 수 있는 플랫폼
-
+![알고있니-003](https://github.com/boostcampwm2023/web05-AlgoITNi/assets/84272873/03e6fe44-49fc-4ef1-9eb1-52747bb93251)
 <p>
     <img src="https://img.shields.io/badge/node-18.12.1-339933?logo=node.js">
     <img src="https://img.shields.io/badge/NestJS-9.0.0-E0234E?logo=NestJS">
