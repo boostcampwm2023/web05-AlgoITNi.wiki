@@ -21,6 +21,8 @@
     <img src="https://img.shields.io/badge/Docker-20.10.21-2496ED?logo=Docker"> 
     <img src="https://img.shields.io/badge/Nginx-1.10.3-009639?logo=Nginx">  
     <img src="https://img.shields.io/badge/Naver Cloud Platform-F9F9F9?logo=Naver"> 
+    <img src="https://img.shields.io/badge/AWS S3-FF9900?logo=amazon-aws"> 
+    <img src="https://img.shields.io/badge/AWS CloudFront-5930B4?logo=amazon-aws"> 
 </p>
 
 ## Team Notion
