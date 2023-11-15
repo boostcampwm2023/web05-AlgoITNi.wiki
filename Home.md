@@ -16,6 +16,8 @@
     <img src="https://img.shields.io/badge/tailwindcss-3.3.5-DB7093?logo=tailwindcss"> 
     <img src="https://img.shields.io/badge/Socket.io-4.5.3-010101?logo=Socket.io"> 
     <img src="https://img.shields.io/badge/WebRTC-1.14.1-333333?logo=WebRTC">
+    <img src="https://img.shields.io/badge/zustand-4.4.6-333333?logo=zustand">
+    
     <br>
     <img src="https://img.shields.io/badge/Docker-20.10.21-2496ED?logo=Docker"> 
     <img src="https://img.shields.io/badge/Nginx-1.10.3-009639?logo=Nginx">  
