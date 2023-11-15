@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Redis-7.0.5-DC382D?logo=Redis"> 
     <br>
     <img src="https://img.shields.io/badge/React-18.2.0-61DAFB?logo=React">
-    <img src="https://img.shields.io/badge/tailwindcss-5.3.6-DB7093?logo=tailwindcss"> 
+    <img src="https://img.shields.io/badge/tailwindcss-3.3.5-DB7093?logo=tailwindcss"> 
     <img src="https://img.shields.io/badge/Socket.io-4.5.3-010101?logo=Socket.io"> 
     <img src="https://img.shields.io/badge/WebRTC-1.14.1-333333?logo=WebRTC">
     <br>
