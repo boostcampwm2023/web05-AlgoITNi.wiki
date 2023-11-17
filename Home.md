@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/WebRTC-1.14.1-333333?logo=WebRTC">
     <img src="https://img.shields.io/badge/zustand-4.4.6-333333?logo=zustand">
     <img src="https://img.shields.io/badge/jest-29.7.0-944058?logo=jest">
-    <img src="https://img.shields.io/badge/testinglibrary-^14.0.0-E33332?logo=testinglibrary">
+    <img src="https://img.shields.io/badge/testinglibrary-14.0.0-E33332?logo=testinglibrary">
     <br>
     <img src="https://img.shields.io/badge/Docker-20.10.21-2496ED?logo=Docker"> 
     <img src="https://img.shields.io/badge/Nginx-1.10.3-009639?logo=Nginx">  
