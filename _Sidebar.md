@@ -4,5 +4,5 @@
   - [프론트엔드 배포를 S3와 Cloud Front로 바꾼 건에 관하여...](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC%EB%A5%BC-S3%EC%99%80-Cloud-Front%EB%A1%9C-%EB%B0%94%EA%BE%BC-%EA%B1%B4%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC...)
   - [AlgoITNi팀은 어떻게 CICD를 구현했을까?](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/AlgoITNi%ED%8C%80%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-CICD%EB%A5%BC-%EA%B5%AC%ED%98%84%ED%96%88%EC%9D%84%EA%B9%8C%3F)
   - [Zustand를 선택한 이유](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/Zustand%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - [AlgoITNi팀은 코드 실행 기능을 어떻게 구현했을까?](https://github.com/boostcampwm2023/web05-AlgoITNi.wiki.git)
+  - [코드 실행 기능을 어떻게 구현했을까?](https://github.com/boostcampwm2023/web05-AlgoITNi.wiki.git)
 - [제품 백로그 보러가기](https://energetic-palm-634.notion.site/b296b0316c684453afcf8156b18883f8?v=b93f6eae946041d0bd4715f7c76decca&pvs=4)
