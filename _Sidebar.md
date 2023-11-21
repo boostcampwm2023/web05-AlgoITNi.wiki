@@ -6,5 +6,6 @@
   - [Zustand를 선택한 이유](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/Zustand%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
   - [코드 실행 기능을 어떻게 구현했을까?](https://github.com/boostcampwm2023/web05-AlgoITNi.wiki.git)
   - [📁 코드를 파일로 저장하기](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%F0%9F%93%81-%EC%BD%94%EB%93%9C%EB%A5%BC-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
+  - [🪟모달에 관하여…](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%F0%9F%AA%9F%EB%AA%A8%EB%8B%AC%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC%E2%80%A6)
 - [회고의 방](https://energetic-palm-634.notion.site/0585d0b25e1a43af9f95fbada6e80adf?v=2c4e553d488c4c6b8f24dc238947e63c&pvs=4)
 - [제품 백로그 보러가기](https://energetic-palm-634.notion.site/b296b0316c684453afcf8156b18883f8?v=b93f6eae946041d0bd4715f7c76decca&pvs=4)
