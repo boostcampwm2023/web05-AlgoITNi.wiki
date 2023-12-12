@@ -1,5 +1,6 @@
 # AlgoITNi
 ## 팀
+🤸🏻‍♂️ [멤버](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)<br>
 🛞 [그라운드 룰](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [기술 정리](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%EA%B8%B0%EC%88%A0-%EC%A0%95%EB%A6%AC)
   - [📷 WebRTC](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/WebRTC)
