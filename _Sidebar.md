@@ -17,8 +17,8 @@
 
 - [제품 백로그 보러가기](https://energetic-palm-634.notion.site/b296b0316c684453afcf8156b18883f8?v=b93f6eae946041d0bd4715f7c76decca&pvs=4)
 ## 회의록
-📄 [week1](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/1%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
-
+📄 [week1](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/1%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)<br>
+📄 [week2](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/2%EC%B0%A8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98)
 ## 회고
 🎞️ [week1](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)<br>
 🎞️ [week2](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)<br>
