@@ -1,5 +1,6 @@
 # AlgoITNi
-- [그라운드 룰](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+## 팀
+🛞 [그라운드 룰](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [기술 정리](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%EA%B8%B0%EC%88%A0-%EC%A0%95%EB%A6%AC)
   - [📷 WebRTC](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/WebRTC)
   - [🚀 프론트엔드 배포를 S3와 Cloud Front로 바꾼 건에 관하여...](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC%EB%A5%BC-S3%EC%99%80-Cloud-Front%EB%A1%9C-%EB%B0%94%EA%BE%BC-%EA%B1%B4%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC...)
