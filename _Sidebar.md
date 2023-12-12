@@ -1,5 +1,6 @@
 # AlgoITNi
 📕 [노션 보러가기](https://energetic-palm-634.notion.site/AlgoITNi-4d712d57a7be42bfb625d23d5eab5453?pvs=4)
+📕 [노션 보러가기](https://energetic-palm-634.notion.site/AlgoITNi-4d712d57a7be42bfb625d23d5eab5453?pvs=4)
 
 ## 팀
 👻 [멤버](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)<br>
