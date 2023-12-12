@@ -12,13 +12,9 @@
   - [📦 번들링 크기 줄이기](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%F0%9F%93%A6-%EB%B2%88%EB%93%A4%EB%A7%81-%ED%81%AC%EA%B8%B0-%EC%A4%84%EC%9D%B4%EA%B8%B0)
 ## 회고
 🎞️ [week1](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
 🎞️ [week2](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
 🎞️ [week3](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
 🎞️ [week4](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
 🎞️ [week5](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 - [제품 백로그 보러가기](https://energetic-palm-634.notion.site/b296b0316c684453afcf8156b18883f8?v=b93f6eae946041d0bd4715f7c76decca&pvs=4)
