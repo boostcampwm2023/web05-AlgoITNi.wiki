@@ -10,11 +10,12 @@
   - [📄 Input 태그 없이 로컬 파일 불러오기 (사실은 동적 생성)](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%F0%9F%93%84-Input-%ED%83%9C%EA%B7%B8-%EC%97%86%EC%9D%B4-%EB%A1%9C%EC%BB%AC-%ED%8C%8C%EC%9D%BC-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%82%AC%EC%8B%A4%EC%9D%80-%EB%8F%99%EC%A0%81-%EC%83%9D%EC%84%B1))
   - [⏰ 디바운스와 쓰로틀링](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%E2%8F%B0-%EB%94%94%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%99%80-%EC%93%B0%EB%A1%9C%ED%8B%80%EB%A7%81)
   - [📦 번들링 크기 줄이기](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%F0%9F%93%A6-%EB%B2%88%EB%93%A4%EB%A7%81-%ED%81%AC%EA%B8%B0-%EC%A4%84%EC%9D%B4%EA%B8%B0)
-## 회고
-🎞️ [week1](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-🎞️ [week2](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-🎞️ [week3](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-🎞️ [week4](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-🎞️ [week5](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 - [제품 백로그 보러가기](https://energetic-palm-634.notion.site/b296b0316c684453afcf8156b18883f8?v=b93f6eae946041d0bd4715f7c76decca&pvs=4)
+## 회고
+🎞️ [week1](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)<br>
+🎞️ [week2](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)<br>
+🎞️ [week3](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)<br>
+🎞️ [week4](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)<br>
+🎞️ [week5](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)<br>
+🎞️ [week6]()
