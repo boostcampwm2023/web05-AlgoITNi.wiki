@@ -1,5 +1,5 @@
 # AlgoITNi
-📕 [홈](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki)
+📕 [홈](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki)<br>
 📕 [노션 보러가기](https://energetic-palm-634.notion.site/AlgoITNi-4d712d57a7be42bfb625d23d5eab5453?pvs=4)<br>
 📕 [주요 기능](https://github.com/boostcampwm2023/web05-AlgoITNi/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 
