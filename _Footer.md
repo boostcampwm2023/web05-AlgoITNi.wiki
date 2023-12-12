@@ -1,0 +1,1 @@
+[팀 노션 바로가기](https://energetic-palm-634.notion.site/AlgoITNi-4d712d57a7be42bfb625d23d5eab5453?pvs=4)
